@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Commande | Magic Fit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="brand">
+            <img src="logo.jpg" alt="Magic Fit" class="logo">
+            <span>Magic Fit</span>
+        </a>
+
+        <a href="index.html" class="back">← Retour</a>
+    </header>
+
+    <main class="order-main">
+
+        <div class="item-card">
+
+            <img id="p-image" alt="">
+
+            <div class="item-info">
+                <h3 id="p-name"></h3>
+                <p class="price" id="p-price"></p>
+            </div>
+
+            <div class="qty">
+                <button type="button" id="minus">−</button>
+                <span id="qty">1</span>
+                <button type="button" id="plus">+</button>
+            </div>
+
+        </div>
+
+        <h4>Détails de la commande</h4>
+
+        <div class="row">
+            <span id="d-name"></span>
+            <b id="d-total"></b>
+        </div>
+
+        <form id="order-form">
+
+            <h4>Informations du client</h4>
+
+            <div class="two">
+                <input id="name" placeholder="Nom et prénom" required>
+                <input id="phone" type="tel" placeholder="Téléphone" required>
+            </div>
+
+            <input id="phone2" type="tel"
+                placeholder="Deuxième téléphone (optionnel)">
+
+            <div class="two">
+                <select id="wilaya" required>
+                    <option value="">Choisir la wilaya</option>
+                </select>
+
+                <input id="commune" placeholder="Commune" required>
+            </div>
+
+            <input id="address" placeholder="Adresse complète" required>
+
+            <h4>Lieu de livraison</h4>
+
+            <label class="radio">
+                <input type="radio" name="place" value="domicile" checked>
+                À domicile
+            </label>
+
+            <label class="radio">
+                <input type="radio" name="place" value="bureau">
+                Au bureau de livraison
+            </label>
+
+            <textarea id="notes" placeholder="Vos remarques..."></textarea>
+
+            <div class="summary">
+
+                <div class="row">
+                    <span>Prix de livraison</span>
+                    <span id="s-delivery">—</span>
+                </div>
+
+                <div class="row">
+                    <span>Prix des produits</span>
+                    <span id="s-products"></span>
+                </div>
+
+                <div class="row total">
+                    <span>Coût total</span>
+                    <span id="s-total"></span>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn-black">
+                Commander maintenant
+            </button>
+
+        </form>
+
+    </main>
+
+    <script src="products.js"></script>
+    <script src="order.js"></script>
+
+</body>
+</html>

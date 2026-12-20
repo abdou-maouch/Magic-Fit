@@ -1,0 +1,85 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 page -->
+<html lang="fr"> <!-- The page language is French -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Supports accents and special characters -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Makes the page fit phone screens properly -->
+    <title>Magic Fit | Boutique Sport</title> <!-- Text shown in the browser tab -->
+    <link rel="stylesheet" href="style.css"> <!-- Loads your CSS file -->
+</head>
+
+<body>
+
+    <!-- HEADER: logo + navigation -->
+    <header>
+        <a href="index.html" class="brand"> <!-- Clicking logo/name goes to the home page -->
+            <img src="Pics/logo.jpg" alt="Magic Fit Logo" class="logo">
+            <!-- alt = text shown if the image fails, also used by screen readers -->
+            <span>Magic Fit</span> <!-- Brand name -->
+        </a>
+
+        <nav>
+            <a href="#produits">Produits</a> <!-- Scrolls to the element with id="produits" -->
+            <a href="#localisation">Localisation</a> <!-- Scrolls to id="localisation" -->
+        </nav>
+    </header>
+
+    <main> <!-- Main content of the page -->
+
+        <!-- PRODUCTS SECTION -->
+        <section id="produits"> <!-- id lets the nav link jump here -->
+            <h2>Nos produits</h2> <!-- Section title -->
+            <p class="subtitle">Découvrez nos équipements sportifs.</p>
+
+            <div class="grid"> <!-- Container: CSS turns it into a grid of cards -->
+
+                <!-- PRODUCT CARD 1 -->
+                <article class="card">
+                    <img src="Pics\picture.webp"
+                         alt="Barre parallèle"
+                         class="product-image"> <!-- Product photo -->
+
+                    <div class="card-content"> <!-- Text area inside the card -->
+                        <h3>Bar Fix parallèle</h3> <!-- Product name -->
+                        <p class="desc">
+                            Barre parallèle pour vos exercices à la maison.
+                        </p> <!-- Short description -->
+                        <p class="price">2000 DA</p> <!-- Price -->
+
+                        <!-- Opens WhatsApp with a pre-written order message -->
+                        <a class="btn" href="order.html?id=1">Commander</a>
+                    </div>
+                </article>
+
+                <!-- PRODUCT CARD 2 (placeholder: replace text, price and image) -->
+                <article class="card">
+                    <img src="Pics\picture.webp"
+                         alt="Équipement sportif"
+                         class="product-image">
+
+                    <div class="card-content">
+                        <h3>Autre produit</h3>
+                        <p class="desc">
+                            Description de votre deuxième produit.
+                        </p>
+                        <p class="price">1500 DA</p>
+
+                        <button class="btn" href="order.html?id=2">Ajouter au Panier</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+       
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Magic Fit. Tous droits réservés.</p> <!-- &copy; = © symbol -->
+    </footer>
+
+<script src="script.js"></script>
+<!-- Loads JavaScript last, so the page content is already ready when the script runs -->
+</body>
+</html>
